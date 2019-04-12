@@ -4,3 +4,7 @@
 [Swift 5.0 值得关注的特性：增加 Result<T, E: Error> 枚举类型](https://www.jianshu.com/p/a3712edc9367)
 
 [Swift---Swift5基本语法](https://www.cnblogs.com/1-434/p/10512719.html)
+
+[Swift泛型协议的N种用法](http://www.cnblogs.com/manupstairs/p/5960992.html)
+
+[Swift泛型语法高级处理一例](https://blog.csdn.net/mydo/article/details/80051386)
