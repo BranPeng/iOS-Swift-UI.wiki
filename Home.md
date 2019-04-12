@@ -1,0 +1,6 @@
+
+[Advanced-Swift](https://github.com/Liaoworking/Advanced-Swift/blob/master/%E7%AC%AC%E4%BA%8C%E7%AB%A0%EF%BC%9A%E5%86%85%E5%BB%BA%E9%9B%86%E5%90%88%E7%B1%BB%E5%9E%8B/2.1%20%E6%95%B0%E7%BB%84.md)
+
+[Swift 5.0 值得关注的特性：增加 Result<T, E: Error> 枚举类型](https://www.jianshu.com/p/a3712edc9367)
+
+[Swift---Swift5基本语法](https://www.cnblogs.com/1-434/p/10512719.html)
