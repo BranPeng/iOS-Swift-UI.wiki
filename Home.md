@@ -8,3 +8,10 @@
 [Swift泛型协议的N种用法](http://www.cnblogs.com/manupstairs/p/5960992.html)
 
 [Swift泛型语法高级处理一例](https://blog.csdn.net/mydo/article/details/80051386)
+
+
+### JG-GuoJun
+
+[Blog](http://www.cnblogs.com/GJ-ios/)
+
+[Github](https://github.com/mengzhihun6?tab=repositories)
