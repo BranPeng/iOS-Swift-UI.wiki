@@ -18,3 +18,8 @@
 
 
 ### [awesome-ios](https://github.com/vsouza/awesome-ios)
+
+
+[GranibleLabel](https://github.com/dokgi88/GranibleLabel)
+
+[GradientAnimator](https://github.com/iLeafSolutionsPvtLtd/GradientAnimator)
