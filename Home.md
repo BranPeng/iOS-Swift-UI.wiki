@@ -23,3 +23,7 @@
 [GranibleLabel](https://github.com/dokgi88/GranibleLabel)
 
 [GradientAnimator](https://github.com/iLeafSolutionsPvtLtd/GradientAnimator)
+
+[Swift - UIStackView使用详解1（基本介绍、使用样例）](http://www.hangge.com/blog/cache/detail_1749.html)
+
+[UIStackView上手教程](https://www.jianshu.com/p/19fbf3ee2840)
